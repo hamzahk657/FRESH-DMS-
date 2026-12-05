@@ -1,0 +1,12 @@
+{
+  "name": "fresh-dm",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "ubd build"
+  },
+  "devDependencies": {
+    "@unbound-app/api": "1.3.2",
+    "@unbound-app/cli": "3.6.3"
+  }
+}
